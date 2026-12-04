@@ -1,0 +1,13 @@
+/* Project 1: Portfolio Page - write all your CSS in this file.
+   Do not use style="..." attributes or <style> tags in index.html.
+
+   TODO checklist (read README.md for details):
+   1. :root with at least 3 custom properties, e.g. --primary, --text, --bg,
+      and use at least 3 of them with var(--name).
+   2. box-sizing: border-box (usually on *, *::before, *::after).
+   3. img { max-width: 100%; } so images never overflow on phones.
+   4. Flexbox somewhere (display: flex), for example the nav links or the skills list.
+   5. Grid somewhere (display: grid), for example the project cards.
+   6. At least one media query, for example @media (min-width: 768px) { ... }.
+   7. A :hover rule and a :focus (or :focus-visible) rule, for links, buttons or inputs.
+*/
